@@ -213,4 +213,8 @@
     <string name="error_pin_not_supported_for_operation">Ellenőrzés szükséges, de a PIN-kód nem használható ehhez a művelethez</string>
     <string name="hint_nfc_off">Az NFC ki van kapcsolva</string>
     <string name="instruction_no_transport">Nincs használható csatlakozási mód</string>
+    <string name="credential_progress_title">Hitelesítő adatok olvasása</string>
+    <string name="credential_progress_rp_count">%1$d. webhely, összesen: %2$d</string>
+    <string name="credential_progress_hold_key">Tartsa a biztonsági kulcsot a telefon hátoldalához.</string>
+    <string name="error_enumerate_credentials">Nem sikerült betölteni a(z) %1$s hitelesítő adatait: %2$s</string>
 </resources>

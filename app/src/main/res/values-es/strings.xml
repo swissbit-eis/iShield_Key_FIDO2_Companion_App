@@ -190,7 +190,7 @@
     <string name="app_name">Authnkey</string>
     <string name="device_info_option_rk">Credenciales residentes</string>
     <string name="instruction_usb_permission_denied">Permiso de USB denegado. Inténtalo de nuevo o usa NFC.</string>
-    <string name="pin_policy_violation_message">El nuevo PIN no cumple con los requisitos del autenticador.\n\nEl PIN debe tener al menos 4 carácteres (o más, dependiendo del autenticador) y un máximo de 63 bytes.</string>
+    <string name="pin_policy_violation_message">El nuevo PIN no cumple con los requisitos del autenticador.\n\nEl PIN debe tener al menos 4 caracteres (o más, dependiendo del autenticador) y un máximo de 63 bytes.</string>
     <string name="credential_username">Nombre de usuario: %1$s</string>
     <string name="device_info_limit_max_creds_in_list">Límite de credenciales en lista</string>
     <string name="credential_detail_credential_id">ID de credencial</string>

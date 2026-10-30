@@ -132,7 +132,7 @@
     <string name="pin_blocked_title">PIN-kode blokeret</string>
     <string name="pin_blocked_message">PIN-koden til din sikkerhedsnøgle er blevet spærret på grund af for mange forkerte indtastninger.\n\nDu skal nulstille din sikkerhedsnøgle.</string>
     <string name="pin_policy_violation_title">PIN-kode politikken er ikke overholdt</string>
-    <string name="pin_policy_violation_message">Den nye PIN-kode overholder ikke sikkerhedsnøglens krav.\n\nPIN-koder skal bestå af mindst 4 tegn (eller flere afhængigt af sikkerhedsnøglen) og højst 63 tegn.</string>
+    <string name="pin_policy_violation_message">Den nye PIN-kode overholder ikke sikkerhedsnøglens krav.\n\nPIN-koder skal bestå af mindst 4 tegn (eller flere afhængigt af sikkerhedsnøglen) og højst 63 bytes.</string>
     <string name="pin_not_set_title">Ingen PIN-kode indstillet</string>
     <string name="pin_not_set_message">Der er ikke angivet en PIN-kode til din sikkerhedsnøgle.\n\nBrug \"Indstil PIN-kode\" i stedet for \"Skift PIN-kode\".</string>
     <string name="pin_set_success_title">PIN-koden blev ændret korrekt</string>
@@ -213,4 +213,8 @@
     <string name="instruction_usb_permission_denied_no_nfc">USB-tilladelse nægtet. Prøv igen.</string>
     <string name="hint_nfc_off">NFC er slukket</string>
     <string name="action_turn_on_nfc">Tænd</string>
+    <string name="credential_progress_title">Læser legitimationsoplysninger</string>
+    <string name="credential_progress_rp_count">Websted %1$d af %2$d</string>
+    <string name="credential_progress_hold_key">Hold din sikkerhedsnøgle mod bagsiden af din telefon.</string>
+    <string name="error_enumerate_credentials">Kunne ikke indlæse legitimationsoplysninger for %1$s: %2$s</string>
 </resources>

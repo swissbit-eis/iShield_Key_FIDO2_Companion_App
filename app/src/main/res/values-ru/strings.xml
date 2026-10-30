@@ -213,4 +213,8 @@
     <string name="action_turn_on_nfc">Включить</string>
     <string name="hint_nfc_off">NFC выключен</string>
     <string name="instruction_no_transport">Нет доступного способа подключения</string>
+    <string name="credential_progress_title">Чтение учётных данных</string>
+    <string name="credential_progress_rp_count">Сайт %1$d из %2$d</string>
+    <string name="credential_progress_hold_key">Держите ключ безопасности у задней панели телефона.</string>
+    <string name="error_enumerate_credentials">Не удалось загрузить учётные данные для %1$s: %2$s</string>
 </resources>
