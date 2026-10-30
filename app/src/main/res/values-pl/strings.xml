@@ -214,9 +214,14 @@
     <string name="delete">Usuń</string>
     <string name="credential_detail_username">Nazwa użytkownika</string>
     <string name="no">Nie</string>
-    <string name="app_name">Authnkey</string>
+    <string name="app_name">iShield Key FIDO2 Companion</string>
     <string name="error_enumerate_credentials">Nie udało się wczytać poświadczeń dla %1$s: %2$s</string>
     <string name="credential_progress_title">Odczytywanie poświadczeń</string>
     <string name="credential_progress_rp_count">Witryna %1$d z %2$d</string>
     <string name="credential_progress_hold_key">Trzymaj klucz bezpieczeństwa przyłożony do tyłu telefonu.</string>
+    <string name="about">O aplikacji</string>
+    <string name="licenses">Licencje</string>
+    <string name="app_version">Wersja %1$s</string>
+    <string name="authnkey_attribution">Aplikacja rozwijana i utrzymywana przez Swissbit.\n\nOparta na otwartym projekcie Authnkey.\n\nW sprawach pomocy i zgłoszeń błędów skontaktuj się z Swissbit.</string>
+    <string name="app_license">Licencja aplikacji i oznaczenia marki</string>
 </resources>

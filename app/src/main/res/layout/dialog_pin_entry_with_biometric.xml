@@ -8,7 +8,7 @@
     android:paddingTop="8dp"
     android:paddingBottom="8dp">
 
-    <pl.lebihan.authnkey.PinInputField
+    <com.swissbit.ishield.fido2companion.PinInputField
         android:id="@+id/pinInputField"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -22,6 +22,6 @@
         android:text="@string/btn_use_biometric"
         app:icon="@drawable/fingerprint_24"
         app:iconGravity="textStart"
-        style="@style/Widget.Material3.Button.OutlinedButton" />
+        style="@style/Widget.IShieldKey.Button.Outlined" />
 
 </LinearLayout>
