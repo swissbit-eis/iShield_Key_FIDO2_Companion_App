@@ -533,7 +533,13 @@ class CredentialProviderActivity : AppCompatActivity() {
                 setState(CredentialBottomSheet.State.PROCESSING)
 
                 val transport = withContext(Dispatchers.IO) {
-                    UsbTransport.connect(usbManager, device)
+                    // On Samsung devices, detaching the keyboard can recreate the system
+                    // credential selector and cancel the request before we return the response.
+                    UsbTransport.connect(
+                        usbManager,
+                        device,
+                        detachUSBKeyboard = !Build.MANUFACTURER.equals("samsung", ignoreCase = true),
+                    )
                 }
 
                 ctapSession = CtapSession.attach(transport)
