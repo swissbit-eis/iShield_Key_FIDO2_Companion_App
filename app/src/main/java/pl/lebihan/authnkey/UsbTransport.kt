@@ -397,8 +397,15 @@ class UsbTransport private constructor(
         /**
          * Connect to a FIDO USB device.
          * Opens the HID interface and initializes the CTAPHID channel.
+         *
+         * @param detachUSBKeyboard detach other HID interfaces to allow the soft keyboard.
+         * Disable this on devices where detaching a keyboard restarts the system credential selector.
          */
-        suspend fun connect(usbManager: UsbManager, device: UsbDevice): UsbTransport {
+        suspend fun connect(
+            usbManager: UsbManager,
+            device: UsbDevice,
+            detachUSBKeyboard: Boolean = true,
+        ): UsbTransport {
             val (hidInterface, endpoints) = findFidoInterface(device)
                 ?: throw AuthnkeyError.ConnectionFailed()
             val (inEp, outEp) = endpoints
@@ -419,9 +426,13 @@ class UsbTransport private constructor(
 
             // Claim other HID interfaces (e.g. OTP keyboard) to detach the
             // kernel input driver and prevent soft keyboard suppression.
-            val auxiliaryInterfaces = (0 until device.interfaceCount)
-                .map { device.getInterface(it) }
-                .filter { it != hidInterface && it.interfaceClass == UsbConstants.USB_CLASS_HID }
+            val auxiliaryInterfaces = if (detachUSBKeyboard) {
+                (0 until device.interfaceCount)
+                    .map { device.getInterface(it) }
+                    .filter { it != hidInterface && it.interfaceClass == UsbConstants.USB_CLASS_HID }
+            } else {
+                emptyList()
+            }
 
             auxiliaryInterfaces.forEach { connection.claimInterface(it, true) }
 
