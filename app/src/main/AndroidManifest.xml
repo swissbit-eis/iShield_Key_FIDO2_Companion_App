@@ -21,6 +21,7 @@
         <!-- Main Activity -->
         <activity
             android:name=".MainActivity"
+            android:theme="@style/Theme.Authnkey.Splash"
             android:exported="true"
             android:launchMode="singleTop"
             android:configChanges="keyboard|keyboardHidden">
@@ -29,6 +30,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Open-source licenses -->
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false" />
 
         <!-- Credential Provider Activity -->
         <activity

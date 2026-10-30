@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Match the button shape and typography of the passcode app. -->
+    <style name="ShapeAppearanceOverlay.IShieldKey.Button" parent="ShapeAppearanceOverlay.Material3.Button">
+        <item name="cornerSizeBottomRight">8dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.025</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.IShieldKey.Button</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.IShieldKey.Button.Filled</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.025</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.IShieldKey.Button</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.IShieldKey.Button.Outlined</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.025</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.IShieldKey.Button</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button.Dialog.Filled" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.025</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.IShieldKey.Button</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.IShieldKey.Button.Filled</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button.Dialog.Outlined" parent="Widget.IShieldKey.Button.Dialog.Filled">
+        <item name="strokeWidth">2dp</item>
+        <item name="strokeColor">@color/swissbit_blue_normal</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.IShieldKey.Button.Outlined</item>
+    </style>
+
+    <style name="Widget.IShieldKey.Button.Dialog.Outlined.Neutral" parent="Widget.IShieldKey.Button.Dialog.Outlined">
+        <item name="android:layout_marginStart">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.IShieldKey.Button.Filled" parent="ThemeOverlay.Material3.Button">
+        <item name="colorContainer">@color/swissbit_blue_normal</item>
+        <item name="colorContainerChecked">@color/swissbit_blue_normal</item>
+        <item name="colorContainerUnchecked">@color/swissbit_blue_normal</item>
+        <item name="colorOnContainer">@color/swissbit_white</item>
+        <item name="colorOnContainerChecked">@color/swissbit_white</item>
+        <item name="colorOnContainerUnchecked">@color/swissbit_white</item>
+    </style>
+
+    <style name="ThemeOverlay.IShieldKey.Button.Outlined" parent="ThemeOverlay.Material3.Button.TextButton">
+        <item name="colorPrimary">@color/swissbit_blue_normal</item>
+        <item name="colorOutline">@color/swissbit_blue_normal</item>
+    </style>
+
+    <style name="ThemeOverlay.IShieldKey.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.IShieldKey.Button.Dialog.Filled</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.IShieldKey.Button.Dialog.Outlined</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.IShieldKey.Button.Dialog.Outlined.Neutral</item>
+        <item name="buttonBarButtonStyle">@style/Widget.IShieldKey.Button.Dialog.Outlined</item>
+    </style>
+</resources>

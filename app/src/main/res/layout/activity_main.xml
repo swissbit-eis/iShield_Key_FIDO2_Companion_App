@@ -4,135 +4,169 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:background="@color/swissbit_white">
 
-    <!-- Credential Provider Status -->
-    <LinearLayout
-        android:id="@+id/providerStatusContainer"
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:padding="12dp"
-        android:layout_marginBottom="8dp"
-        android:background="@drawable/bg_provider_status"
-        android:visibility="gone">
+        android:background="@color/swissbit_blue_normal">
 
-        <TextView
-            android:id="@+id/providerStatusText"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/provider_enabled"
-            android:textSize="14sp"
-            android:textColor="?android:attr/textColorPrimary" />
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/app_name"
+            app:menu="@menu/main_menu" />
+    </com.google.android.material.appbar.AppBarLayout>
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnEnableProvider"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/btn_enable"
-            android:visibility="gone"
-            app:strokeColor="@color/provider_button_outline"
-            style="@style/Widget.Material3.Button.OutlinedButton" />
-    </LinearLayout>
-
-    <!-- NFC off hint -->
-    <LinearLayout
-        android:id="@+id/nfcHintContainer"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:padding="12dp"
-        android:layout_marginBottom="8dp"
-        android:background="@drawable/bg_hint_row"
-        android:visibility="gone">
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/hint_nfc_off"
-            android:textSize="14sp"
-            android:textColor="@color/hint_text" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnNfcSettings"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/action_turn_on_nfc"
-            app:strokeColor="@color/provider_button_outline"
-            style="@style/Widget.Material3.Button.OutlinedButton" />
-    </LinearLayout>
-
-    <TextView
-        android:id="@+id/statusText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:minLines="2"
-        android:text="@string/waiting_for_key"
-        android:textSize="16sp"
-        android:gravity="center"
-        android:padding="16dp"
-        android:textColor="?android:attr/textColorPrimary" />
-
-    <TextView
-        android:id="@+id/connectionType"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/not_connected"
-        android:textSize="12sp"
-        android:gravity="center"
-        android:textColor="?android:attr/textColorSecondary" />
-
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:layout_marginVertical="16dp"
-        android:background="?android:attr/listDivider" />
-
-    <Button
-        android:id="@+id/btnDeviceInfo"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:minHeight="56dp"
-        android:text="@string/btn_show_device_status"
-        android:enabled="false" />
-
-    <Button
-        android:id="@+id/btnListCredentials"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:minHeight="56dp"
-        android:layout_marginTop="8dp"
-        android:text="@string/btn_list_credentials"
-        android:enabled="false" />
-
-    <Button
-        android:id="@+id/btnChangePin"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:minHeight="56dp"
-        android:layout_marginTop="8dp"
-        android:text="@string/btn_change_pin"
-        android:enabled="false" />
-
-    <ScrollView
+    <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:layout_marginTop="16dp">
+        android:fillViewport="true">
 
-        <TextView
-            android:id="@+id/resultText"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:fontFamily="monospace"
-            android:textSize="12sp"
-            android:padding="8dp"
-            android:background="?android:attr/colorBackgroundFloating"
-            android:textColor="?android:attr/textColorPrimary" />
-    </ScrollView>
+            android:orientation="vertical"
+            android:padding="16dp">
 
+            <!-- Credential Provider Status -->
+            <LinearLayout
+                android:id="@+id/providerStatusContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_provider_status"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/providerStatusText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/provider_enabled"
+                    android:textSize="14sp"
+                    android:textColor="?android:attr/textColorPrimary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEnableProvider"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_enable"
+                    android:visibility="gone"
+                    app:strokeColor="@color/provider_button_outline"
+                    style="@style/Widget.IShieldKey.Button.Outlined" />
+            </LinearLayout>
+
+            <!-- NFC off hint -->
+            <LinearLayout
+                android:id="@+id/nfcHintContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_hint_row"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/hint_nfc_off"
+                    android:textSize="14sp"
+                    android:textColor="@color/hint_text" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNfcSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/action_turn_on_nfc"
+                    app:strokeColor="@color/provider_button_outline"
+                    style="@style/Widget.IShieldKey.Button.Outlined" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/nfcPrompt"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="16dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:visibility="gone"
+                app:srcCompat="@drawable/ishield_nfc_prompt" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="2"
+                android:text="@string/waiting_for_key"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="16dp"
+                android:textColor="?android:attr/textColorPrimary" />
+
+            <TextView
+                android:id="@+id/connectionType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/not_connected"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:textColor="?android:attr/textColorSecondary" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="16dp"
+                android:background="?android:attr/listDivider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeviceInfo"
+                style="@style/Widget.IShieldKey.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
+                android:text="@string/btn_show_device_status"
+                android:enabled="false" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnListCredentials"
+                style="@style/Widget.IShieldKey.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/btn_list_credentials"
+                android:enabled="false" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChangePin"
+                style="@style/Widget.IShieldKey.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/btn_change_pin"
+                android:enabled="false" />
+
+            <TextView
+                android:id="@+id/resultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="monospace"
+                android:textSize="12sp"
+                android:padding="8dp"
+                android:textColor="?android:attr/textColorPrimary" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
 </LinearLayout>

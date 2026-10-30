@@ -1,16 +1,17 @@
-# Authnkey
+# iShield Key FIDO2 Companion
 
-A credential provider for Android that supports FIDO2/CTAP2 security keys over NFC and USB.
-
-[<img src="https://f-droid.org/badge/get-it-on.png"
-    alt="Get it on F-Droid"
-    height="80">](https://f-droid.org/packages/pl.lebihan.authnkey)
+This is a fork of the Authnkey app which supports the iShield Key and has been branded by Swissbit.
+The app is a credential provider for Android that supports FIDO2/CTAP2 security keys over NFC and USB and can be used to manage FIDO functionality.
+The app still works with all security keys already supported by Authnkey.
 
 ## Background
 
-Many NFC security keys don't work properly on Android. Native CTAP2 over NFC only works with keys that support applet selection using extended encoding, and plenty of keys and smartcards don't. Those keys are stuck with basic U2F-style tap-to-authenticate, which means no PIN verification and no discoverable credentials (passkeys).
+Many NFC security keys, like the iShield Key, don't work properly on Android.
+Native CTAP2 over NFC only works with keys that support applet selection using extended encoding, and plenty of keys and smartcards don't.
+Those keys are stuck with basic U2F-style tap-to-authenticate, which means no PIN verification and no discoverable credentials (passkeys).
 
-Additionally, Android's FIDO2 support depends on Google Play Services. Authnkey implements the CTAP2 protocol directly, so full passkey functionality works even on devices without GApps.
+Additionally, Android's FIDO2 support depends on Google Play Services.
+iShield Key FIDO2 Companion implements the CTAP2 protocol directly, so full passkey functionality works even on devices without GApps.
 
 ## Features
 
@@ -28,7 +29,7 @@ Additionally, Android's FIDO2 support depends on Google Play Services. Authnkey 
 ## Usage
 
 1. Install the app
-2. Enable Authnkey in Settings → Passwords & accounts → Passwords, passkeys, and data services
+2. Enable iShield Key FIDO2 Companion in Settings → Passwords & accounts → Passwords, passkeys, and data services
 3. When a site or app requests a passkey, select "Security Key" from the credential provider options
 
 In Chrome, the companion app may not appear during passkey registration if no screen lock is configured.
@@ -38,16 +39,6 @@ In Chrome, the companion app may not appear during passkey registration if no sc
 ```
 ./gradlew assembleDebug
 ```
-
-## Translations
-
-Authnkey is available in multiple languages thanks to contributors. If you'd like to add or improve a translation, you are welcome to do so on [Toolate](https://toolate.othing.xyz/projects/authnkey/).
-
-<a href="https://toolate.othing.xyz/projects/authnkey/">
-<img src="https://toolate.othing.xyz/widget/authnkey/multi-auto.svg" alt="Translation status" />
-</a>
-
-**Note:** Due to the way Toolate handles synchronization with the repository, translations may occasionally disappear after updates. If this happens, your previous translations can be found under the *Automatic suggestions* tab for each string, or you can re-upload them from a previous commit via the Files tab in the app component.
 
 ## License
 

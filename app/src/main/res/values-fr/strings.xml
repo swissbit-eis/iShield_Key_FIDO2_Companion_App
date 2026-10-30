@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Authnkey</string>
+    <string name="app_name">iShield Key FIDO2 Companion</string>
 
     <!-- Credential Provider Service -->
     <string name="credential_provider_subtitle">Clés d\'accès sur clés de sécurité matérielle</string>
@@ -261,4 +261,9 @@
     <string name="instruction_waiting_biometric">Touchez le capteur d\'empreintes digitales sur votre clé de sécurité…</string>
     <string name="error_uv_failed">Échec de la vérification biométrique</string>
     <string name="error_uv_blocked">Vérification biométrique bloquée. Utilisez le code PIN à la place.</string>
+    <string name="about">À propos</string>
+    <string name="licenses">Licences</string>
+    <string name="app_version">Version %1$s</string>
+    <string name="authnkey_attribution">Développé et maintenu par Swissbit.\n\nBasé sur le projet open source Authnkey.\n\nPour obtenir de l\'aide ou signaler un problème, veuillez contacter Swissbit.</string>
+    <string name="app_license">Licence et identité visuelle de l\'application</string>
 </resources>

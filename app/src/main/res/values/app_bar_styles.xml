@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.IShieldKey.Toolbar" parent="Widget.Material3.Toolbar.Surface">
+        <item name="android:background">@color/swissbit_blue_normal</item>
+        <item name="titleTextAppearance">@style/TextAppearance.IShieldKey.Toolbar.Title</item>
+        <item name="titleCentered">true</item>
+        <item name="navigationIconTint">@color/swissbit_white</item>
+        <item name="popupTheme">@style/ThemeOverlay.Material3</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.IShieldKey.Toolbar</item>
+    </style>
+    <style name="TextAppearance.IShieldKey.Toolbar.Title" parent="TextAppearance.Material3.ActionBar.Title">
+        <item name="android:fontFamily">@font/handel_gothic_d_light</item>
+        <item name="fontFamily">@font/handel_gothic_d_light</item>
+        <item name="android:textColor">@color/swissbit_white</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">0.0112</item>
+    </style>
+    <style name="ThemeOverlay.IShieldKey.Toolbar" parent="">
+        <item name="colorSurface">@color/swissbit_blue_normal</item>
+        <item name="colorOnSurface">@color/swissbit_white</item>
+        <item name="colorOnSurfaceVariant">@color/swissbit_white</item>
+        <item name="colorControlNormal">@color/swissbit_white</item>
+    </style>
+</resources>

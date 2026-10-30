@@ -2,16 +2,17 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.aboutlibraries.android)
 }
 
 android {
-    namespace = "pl.lebihan.authnkey"
+    namespace = "com.swissbit.ishield.fido2companion"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "pl.lebihan.authnkey"
+        applicationId = "com.swissbit.ishield.fido2companion"
         minSdk = 34
         targetSdk = 37
         versionCode = 13
@@ -53,7 +54,9 @@ android {
 }
 
 dependencies {
+    implementation(libs.aboutlibraries.core)
     implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.core.splashscreen)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.credentials)
     implementation(libs.kotlinx.coroutines.android)

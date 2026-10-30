@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Authnkey</string>
+    <string name="app_name">iShield Key FIDO2 Companion</string>
 
     <!-- Credential Provider Service -->
     <string name="credential_provider_subtitle">Passkeys on hardware Security Keys</string>
@@ -21,7 +21,7 @@
     <string name="instruction_connect_key">Hold your security key against the back of your phone, or plug it in via USB</string>
     <string name="instruction_connect_key_nfc_only">Hold your security key against the back of your phone</string>
     <string name="instruction_connect_key_usb_only">Plug your security key in via USB</string>
-    <string name="instruction_no_transport">No usable connection method</string>
+    <string name="instruction_no_transport">NFC and USB are unavailable</string>
     <string name="instruction_touch_key">Touch your security key to confirm…</string>
     <string name="instruction_signing_in">Signing in…</string>
     <string name="instruction_creating">Creating passkey…</string>
@@ -263,4 +263,9 @@
     <string name="credential_deleted">Credential deleted</string>
     <string name="credential_delete_error">Failed to delete: %1$s</string>
     <string name="delete">Delete</string>
+    <string name="about">About</string>
+    <string name="licenses">Licenses</string>
+    <string name="app_version">Version %1$s</string>
+    <string name="authnkey_attribution">Developed and maintained by Swissbit.\n\nBased on the open-source Authnkey project.\n\nFor support and bug reports, please contact Swissbit.</string>
+    <string name="app_license">App license and branding</string>
 </resources>

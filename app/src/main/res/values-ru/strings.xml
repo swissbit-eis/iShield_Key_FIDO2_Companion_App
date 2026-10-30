@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Authnkey</string>
+    <string name="app_name">iShield Key FIDO2 Companion</string>
     <string name="credential_provider_subtitle">Ключи Passkey на аппаратных ключах безопасности</string>
     <string name="credential_entry_title">Ключ безопасности</string>
     <string name="credential_create_description">Создать ключ Passkey на вашем ключе безопасности для %1$s</string>
@@ -213,6 +213,11 @@
     <string name="action_turn_on_nfc">Включить</string>
     <string name="hint_nfc_off">NFC выключен</string>
     <string name="instruction_no_transport">Нет доступного способа подключения</string>
+    <string name="about">О приложении</string>
+    <string name="licenses">Лицензии</string>
+    <string name="app_version">Версия %1$s</string>
+    <string name="authnkey_attribution">Разработка и сопровождение: Swissbit.\n\nНа основе проекта с открытым исходным кодом Authnkey.\n\nПо вопросам поддержки и сообщениям об ошибках обращайтесь в Swissbit.</string>
+    <string name="app_license">Лицензия приложения и фирменный стиль</string>
     <string name="credential_progress_title">Чтение учётных данных</string>
     <string name="credential_progress_rp_count">Сайт %1$d из %2$d</string>
     <string name="credential_progress_hold_key">Держите ключ безопасности у задней панели телефона.</string>

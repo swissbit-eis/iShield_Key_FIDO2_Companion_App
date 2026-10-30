@@ -187,7 +187,7 @@
     <string name="credential_delete_confirm_message">Se eliminará permanentemente la llave de acceso de %1$s. Ya no podrás iniciar sesión en este sitio web con esta llave de seguridad.</string>
     <string name="error_operation_cancelled">Operación cancelada</string>
     <string name="instruction_touch_key">Toca tu llave de seguridad para confirmar…</string>
-    <string name="app_name">Authnkey</string>
+    <string name="app_name">iShield Key FIDO2 Companion</string>
     <string name="device_info_option_rk">Credenciales residentes</string>
     <string name="instruction_usb_permission_denied">Permiso de USB denegado. Inténtalo de nuevo o usa NFC.</string>
     <string name="pin_policy_violation_message">El nuevo PIN no cumple con los requisitos del autenticador.\n\nEl PIN debe tener al menos 4 caracteres (o más, dependiendo del autenticador) y un máximo de 63 bytes.</string>
@@ -217,4 +217,9 @@
     <string name="credential_progress_title">Leyendo credenciales</string>
     <string name="credential_progress_rp_count">Sitio %1$d de %2$d</string>
     <string name="credential_progress_hold_key">Sostén tu llave de seguridad en la parte posterior de tu teléfono.</string>
+    <string name="about">Acerca de</string>
+    <string name="licenses">Licencias</string>
+    <string name="app_version">Versión %1$s</string>
+    <string name="authnkey_attribution">Desarrollado y mantenido por Swissbit.\n\nBasado en el proyecto de código abierto Authnkey.\n\nPara obtener asistencia e informar de errores, contacta con Swissbit.</string>
+    <string name="app_license">Licencia de la aplicación y marca</string>
 </resources>
