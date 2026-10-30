@@ -31,6 +31,8 @@ Additionally, Android's FIDO2 support depends on Google Play Services. Authnkey 
 2. Enable Authnkey in Settings → Passwords & accounts → Passwords, passkeys, and data services
 3. When a site or app requests a passkey, select "Security Key" from the credential provider options
 
+In Chrome, the companion app may not appear during passkey registration if no screen lock is configured.
+
 ## Building
 
 ```
