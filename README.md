@@ -37,7 +37,7 @@ In Chrome, the companion app may not appear during passkey registration if no sc
 ## Building
 
 ```
-./gradlew assembleDebug
+./gradlew build
 ```
 
 ## License
