@@ -45,7 +45,7 @@ Android's sign-in sheet shows the requesting app and the website. Check both and
 ## Building
 
 ```
-./gradlew assembleDebug
+./gradlew build
 ```
 
 ## License

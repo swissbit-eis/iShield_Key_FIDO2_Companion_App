@@ -23,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Authnkey"
+rootProject.name = "iShield Key FIDO2 Companion"
 include(":app")
